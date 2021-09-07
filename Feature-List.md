@@ -5,9 +5,11 @@
 - Update User info
 - Deactivate (Destroy) Account
 # 2. Dashboard + Portfolio
+- Create a Portfolio of related stocks
 - View (Read) your portfolio
   - Display list of watchlists
 - Update details about the portfolio or which stocks are applied to it
+- Delete a portfolio
 # 3. Asset/Stock Detail
 - List your business (Create an asset/stock)
 - View company and stock details/history

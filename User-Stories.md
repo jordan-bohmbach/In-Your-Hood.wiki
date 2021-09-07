@@ -30,9 +30,9 @@ While on any page of the site:
 
 ## Dashboard + Portfolio
 ### Create Portfolio and add stocks to it
-### Log in
-### Log in
-### Log in
+### View (Read) your portfolio
+### Update details about the portfolio or which stocks are applied to it
+### Delete a portfolio (if it's empty, if not empty you need to sell all the stock in it before you can delete it)
 ## Asset/Stock Detail
 ## Watchlist
 ## Asset/Stock Search

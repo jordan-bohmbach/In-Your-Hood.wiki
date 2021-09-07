@@ -53,4 +53,8 @@ While on any page of the site:
 - Update details about your company
 - Delist your business (Delete an asset/stock)
 ## Watchlist
+- Create a list of stocks you're interested in
+- View stock lists you've created
+- Update/add/delete stocks to watchlists that you've created
+- Delete watchlists
 ## Asset/Stock Search

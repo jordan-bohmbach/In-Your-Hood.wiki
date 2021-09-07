@@ -25,5 +25,5 @@ When I'm on the `/login` page:
 ### Log Out
   - As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 While on any page of the site:
-    - I can log out of my account and be redirected to a page displaying recent Questions.
+    - I can log out of my account and be redirected to a page displaying my Dashboard.
       - So that I can easily log out to keep my information secure.

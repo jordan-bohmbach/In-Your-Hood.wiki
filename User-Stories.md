@@ -29,7 +29,7 @@ While on any page of the site:
       - So that I can easily log out to keep my information secure.
 
 ## Dashboard + Portfolio
-### Log in
+### Create Portfolio and add stocks to it
 ### Log in
 ### Log in
 ### Log in

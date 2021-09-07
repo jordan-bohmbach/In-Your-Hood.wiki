@@ -48,5 +48,9 @@ While on any page of the site:
       * So that I can easily check an account and see the account details
 ### Delete a portfolio (if it's empty, if not empty you need to sell all the stock in it before you can delete it)
 ## Asset/Stock Detail
+- List your business (Create an asset/stock)
+- View company and stock details/history
+- Update details about your company
+- Delist your business (Delete an asset/stock)
 ## Watchlist
 ## Asset/Stock Search

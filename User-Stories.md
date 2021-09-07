@@ -27,3 +27,12 @@ When I'm on the `/login` page:
 While on any page of the site:
     - I can log out of my account and be redirected to a page displaying my Dashboard.
       - So that I can easily log out to keep my information secure.
+
+## Dashboard + Portfolio
+### Log in
+### Log in
+### Log in
+### Log in
+## Asset/Stock Detail
+## Watchlist
+## Asset/Stock Search

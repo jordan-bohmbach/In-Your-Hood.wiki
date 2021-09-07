@@ -30,12 +30,16 @@ While on any page of the site:
 
 ## Dashboard + Portfolio
 ### Create Portfolio and add stocks to it
+* As a logged in user, I want to be able to create a new portfolio and buy stocks in them
+  * When i'm on the `/home` page
+    * I see a list of accounts that I can open
+      * So that I can easily open an account and see the account details
+
+### View (Read) your portfolio
 * As a logged in user, I want to be able to easily see my different portfolios and buy stocks in them
   * When i'm on the `/home` page
     * I see a list of my accounts and portfolios
       * So that I can easily check an account and see the account details
-
-### View (Read) your portfolio
 ### Update details about the portfolio or which stocks are applied to it
 ### Delete a portfolio (if it's empty, if not empty you need to sell all the stock in it before you can delete it)
 ## Asset/Stock Detail

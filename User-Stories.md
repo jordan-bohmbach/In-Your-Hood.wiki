@@ -40,7 +40,12 @@ While on any page of the site:
   * When i'm on the `/home` page
     * I see a list of my accounts and portfolios
       * So that I can easily check an account and see the account details
-### Update details about the portfolio or which stocks are applied to it
+
+### Update details about the portfolio or which stocks you own in it
+* As a logged in user, I want to be able to easily buy and sell stocks in any portfolio or update details such as Employer if the account is a 401k
+  * When i'm on the `/home` page
+    * I see a list of my accounts and portfolios
+      * So that I can easily check an account and see the account details
 ### Delete a portfolio (if it's empty, if not empty you need to sell all the stock in it before you can delete it)
 ## Asset/Stock Detail
 ## Watchlist

@@ -47,15 +47,38 @@ While on any page of the site:
     * I see a list of my accounts and portfolios
       * So that I can easily check an account and see the account details
 ### Delete a portfolio (if it's empty, if not empty you need to sell all the stock in it before you can delete it)
+* As a logged in user, I want to be able to delete my portfolio if it's empty
+  * When i'm on the `/home` page
+    * I see a list of my portfolios
+      * So that I can easily delete an empty portfolio
 ## Asset/Stock Detail
-- List your business (Create an asset/stock)
-- View company and stock details/history
-- Update details about your company
-- Delist your business (Delete an asset/stock)
+* View company and stock details/history
+  * When i'm on the `/stocks/:ticker` page
+    * I see stock details and charts of past performance
+      * So that I can easily get more information about a company
+* Update a stock position
+  * When i'm on the `/stocks/:ticker` page
+    * I can buy or sell shares of that stock
+      * So that I can easily adjust my position in the stock
 ## Watchlist
-- Create a list of stocks you're interested in
-- View stock lists you've created
-- Update/add/delete stocks to watchlists that you've created
-- Delete watchlists
+* Create a list of stocks you're interested in
+  * When i'm on the `/home` page
+    * I can see a list of stocks that I'm tracking
+      * So that I can quickly add stocks that watchlist or build a new watchlist
+* View stock lists you've created
+  * When i'm on the `/home` page
+    * I can view the lists of stocks
+      * So that I can see all of the companies that i'm interested in
+* Update/add/delete stocks to watchlists that you've created
+  * When i'm on the `/home` page
+    * I can modify my watchlists
+      * So that I can update my lists if i'm interested in a new company
+* Delete watchlists
+  * When i'm on the `/home` page
+    * I can delete my watchlists
+      * So that I can get rid of lists that i'm no longer interested in
 ## Asset/Stock Search
-- Search for stock by state
+* Search for stock by state
+  * When i'm on the `/home` page
+    * I can search for a state
+      * So that I can find companies that are located by me that I want to invest in

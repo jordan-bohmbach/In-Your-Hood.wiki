@@ -58,3 +58,4 @@ While on any page of the site:
 - Update/add/delete stocks to watchlists that you've created
 - Delete watchlists
 ## Asset/Stock Search
+- Search for stock by state

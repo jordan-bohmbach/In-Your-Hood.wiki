@@ -52,33 +52,33 @@ While on any page of the site:
     * I see a list of my portfolios
       * So that I can easily delete an empty portfolio
 ## Asset/Stock Detail
-* View company and stock details/history
+* As either a logged in or unregistered user I can view company and stock details/history
   * When i'm on the `/stocks/:ticker` page
     * I see stock details and charts of past performance
       * So that I can easily get more information about a company
-* Update a stock position
+* As either a logged in user I can update a stock position
   * When i'm on the `/stocks/:ticker` page
     * I can buy or sell shares of that stock
       * So that I can easily adjust my position in the stock
 ## Watchlist
-* Create a list of stocks you're interested in
+* As either a logged in user I can create a list of stocks i'm interested in
   * When i'm on the `/home` page
     * I can see a list of stocks that I'm tracking
       * So that I can quickly add stocks that watchlist or build a new watchlist
-* View stock lists you've created
+* As either a logged in user I can view stock lists i have created
   * When i'm on the `/home` page
     * I can view the lists of stocks
       * So that I can see all of the companies that i'm interested in
-* Update/add/delete stocks to watchlists that you've created
+* As either a logged in user I can update/add/delete stocks to watchlists that I have created
   * When i'm on the `/home` page
     * I can modify my watchlists
       * So that I can update my lists if i'm interested in a new company
-* Delete watchlists
+* As either a logged in user I can Delete watchlists
   * When i'm on the `/home` page
     * I can delete my watchlists
       * So that I can get rid of lists that i'm no longer interested in
 ## Asset/Stock Search
-* Search for stock by state
+* As either a logged in or unregistered user I can search for stock by state
   * When i'm on the `/home` page
     * I can search for a state
       * So that I can find companies that are located by me that I want to invest in

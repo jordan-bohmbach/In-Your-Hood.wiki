@@ -1,12 +1,12 @@
 ## /signup
 ### This page displays the sign up form
-  * GET /register
-  * POST /register
+  * GET users/register
+  * POST users/register
 
 ## /login
 ### This page displays the login form
-  * GET /login
-  * POST /login
+  * GET users/login
+  * POST users/login
 
 ## /
 ### This page displays the user's portfolio

@@ -15,4 +15,4 @@ List of user stories for each feature and their respective acceptance criteria
 
 ## Database Schema
 Schema of the PostgreSQL database
-[Database Schema]()
+![Schema Image Not Found](https://github.com/jordan-bohmbach/In-Your-Hood/blob/main/wiki_images/db.png)

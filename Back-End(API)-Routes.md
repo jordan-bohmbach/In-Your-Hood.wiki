@@ -8,6 +8,7 @@ Viewing your watchlists
 
 Adding a stock to your portfolio
 * POST api/watchlists/:watchlist_stocks/trade/:ticker
+* PUT api/portfolio
 
 Deleting a portfolio (first stocks, then portfolio)
 * DELETE api/watchlists/:watchlist_stocks/trade/:ticker

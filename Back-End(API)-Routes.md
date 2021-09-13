@@ -8,6 +8,11 @@ Viewing your watchlists
 
 Adding a stock to your portfolio
 * POST api/watchlists/:watchlist_stocks/trade/:ticker
+
+Adding a trade to your portfolio
+* POST api/trades
+
+Updating a stock in your portfolio
 * PUT api/portfolio
 
 Deleting a portfolio (first stocks, then portfolio)
@@ -21,6 +26,10 @@ Create an asset/stock
 View company/stock details
 * GET api/stocks/:ticker
 
-Update details about your company
+## Stock search
+Searching a stock
+* GET api/search/:query(api/websocket link)
 
-Delist your business
+## News
+Viewing stock related news
+* GET api/news

@@ -3,12 +3,6 @@
 Viewing your portfolio
 * GET api/portfolio
 
-Viewing your watchlists
-* GET api/watchlists/:watchlist_stocks_id
-
-Adding a stock to your portfolio
-* POST api/watchlists/:watchlist_stocks/trade/:ticker
-
 Adding a trade to your portfolio
 * POST api/trades
 
@@ -16,9 +10,17 @@ Updating a stock in your portfolio
 * PUT api/portfolio
 
 Deleting a portfolio (first stocks, then portfolio)
-* DELETE api/watchlists/:watchlist_stocks/trade/:ticker
-
 * DELETE api/portfolio
+
+## Watchlist
+Adding a stock to your watchlist
+* POST api/watchlists/:watchlist_stocks/trade/:ticker
+
+Viewing your watchlists
+* GET api/watchlists/:watchlist_stocks_id
+
+Deleting a stock from your watchlist
+* DELETE api/watchlists/:watchlist_stocks/trade/:ticker
 
 ## Asset/Stock Detail
 Create an asset/stock

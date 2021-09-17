@@ -19,5 +19,4 @@
 - add/delete stocks to watchlists that you've created
 - Delete watchlists
 # 5. Asset/Stock Search
-- Search for stock by state
-- Search by stock type (company category)
+- Search for stock by name

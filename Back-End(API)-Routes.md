@@ -4,7 +4,7 @@
 * GET /api/logout
 * POST /api/signup
 
-## Portfolio
+## Portfolios
 Get portfolio data
 * GET api/portfolios
 

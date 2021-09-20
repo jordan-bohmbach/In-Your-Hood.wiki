@@ -1,21 +1,23 @@
 ## /
-### This page displays the user's portfolio
+### This page displays the splash page
   * GET /
 
 ## /login
 ### This page displays the login form
-  * GET users/login
-  * POST users/login
+  * GET /login
 
 ## /sign-up
 ### This page displays the sign up form
-  * GET users/register
-  * POST users/register
+  * GET /sign-up
 
 ## /dashboard
-  * GET
+### This page displays the users portfolios and watchlists, as well as news for the day
+  * GET /dashboard
 
 ## /stocks/:ticker
 ### This page displays a stock details and chart of past performance
   * GET /stocks/:ticker
-  * POST /stocks/:ticker
+
+## /account
+### This page displays details about a user and their account
+  * GET /account

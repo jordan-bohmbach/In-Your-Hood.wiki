@@ -21,3 +21,7 @@
 ## /account
 ### This page displays details about a user and their account
   * GET /account
+
+## /:portfolio/trade-history
+### This page displays a history of trades in a particular portfolio
+  * GET /:portfolio/trade-history

@@ -2,8 +2,13 @@ Welcome to the In-Your-Hood wiki!
 
 
 ##  Technologies
-List of technologies used in this project
-[Technologies]()
+React - Javascript Frontend
+Flask - Python Backend API
+Psycopg2
+Postgres
+WTForms
+SQLAlchemy
+alembic
 
 ## MVP Feature List
 List of minimal viable product features
